@@ -1,0 +1,13 @@
+{
+  "total_rows": 8,
+  "cleaned_count": 4,
+  "flagged_count": 4,
+  "confidence_threshold": 0.8,
+  "pass_rate": 0.5,
+  "reasons": {
+    "low_confidence:missing_location": 1,
+    "unparseable_date": 1,
+    "duplicate_record_id": 1,
+    "missing_required_field": 1
+  }
+}

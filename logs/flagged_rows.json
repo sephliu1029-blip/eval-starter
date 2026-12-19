@@ -1,0 +1,50 @@
+[
+  {
+    "source_file": "sample_raw.csv",
+    "reason": "low_confidence:missing_location",
+    "confidence": 0.71,
+    "raw": {
+      "record_id": "103",
+      "name": "Clara Lee",
+      "event_date": "1968-07-04",
+      "location": "",
+      "notes": "missing location field"
+    }
+  },
+  {
+    "source_file": "sample_raw.csv",
+    "reason": "unparseable_date",
+    "confidence": null,
+    "raw": {
+      "record_id": "104",
+      "name": "David? Kim",
+      "event_date": "not-a-date",
+      "location": "dallas tx",
+      "notes": "OCR artifact in name"
+    }
+  },
+  {
+    "source_file": "sample_raw.csv",
+    "reason": "duplicate_record_id",
+    "confidence": null,
+    "raw": {
+      "record_id": "101",
+      "name": "alice johnson",
+      "event_date": "2024-03-15",
+      "location": "Austin TX",
+      "notes": "duplicate record_id"
+    }
+  },
+  {
+    "source_file": "sample_raw.json",
+    "reason": "missing_required_field",
+    "confidence": null,
+    "raw": {
+      "record_id": "",
+      "name": "Unknown",
+      "event_date": "1955-01-01",
+      "location": "Travis County",
+      "notes": "missing id"
+    }
+  }
+]

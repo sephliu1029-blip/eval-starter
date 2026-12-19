@@ -1,0 +1,7 @@
+record_id,name,event_date,location,notes
+101,  alice   johnson ,2024/03/15,austin tx,verified entry
+102,BOB SMITH,March 20 2024,Houston TX,clean record
+103,Clara Lee,1968-07-04,,missing location field
+104,David? Kim,not-a-date,dallas tx,OCR artifact in name
+101,alice johnson,2024-03-15,Austin TX,duplicate record_id
+105,  elena rodriguez,05-12-1975,san antonio tx,
